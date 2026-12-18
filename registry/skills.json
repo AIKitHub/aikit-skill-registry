@@ -114,6 +114,19 @@
       "install_project": true,
       "checksum_sha256": null,
       "notes": "Three community skills for using [routerbase](https://routerbase.com/) as an OpenAI-compatible AI gateway: API integration, model routing, and media generation. The upstream repository contains only skill instructions and placeholders; users must supply their own RouterBase API key locally."
+    },
+    {
+      "id": "healthvietnam-skills",
+      "git": {
+        "url": "https://github.com/healthvietnam/healthvietnam.com.git",
+        "ref": "main"
+      },
+      "source_label": "https://github.com/healthvietnam/healthvietnam.com; https://healthvietnam.com/mcp",
+      "supported_agents": ["cursor", "codex", "claude-code"],
+      "install_global": false,
+      "install_project": true,
+      "checksum_sha256": null,
+      "notes": "Five CC BY 4.0 clinical, nutrition, lab-interpretation, maternal-wellness, and Southeast Asian multilingual Agent Skills from Health Vietnam (healthvietnam/healthvietnam.com), paired with a zero-auth read-only Remote MCP endpoint (https://healthvietnam.com/mcp, 11 tools). Users must never transmit identifiable PII or PHI to the remote MCP endpoint."
     }
   ]
 }
